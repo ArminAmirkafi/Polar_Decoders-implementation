@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.12.24)  28 DEC 2026 13:39
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.12.24)  31 DEC 2026 06:58
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1946,12 +1946,12 @@ ipt=arab;mapping=persian-tex-text;!
 Missing character: There is no C in font [./B Nazanin.ttf]/OT:language=dflt;scr
 ipt=arab;mapping=persian-tex-text;!
 LaTeX Font Info:    Font shape `TU/BNazanin(0)/m/n' will be
-(Font)              scaled to size 11.826pt on input line 75.
-[3] [4])
+(Font)              scaled to size 11.826pt on input line 73.
+[3])
 \tf@toc=\write5
 \openout5 = `Polar_SCL_Report_FA_BNazanin.toc'.
 
- [5] (Polar_SCL_Report_FA_BNazanin.lof)
+ [4] [5] (Polar_SCL_Report_FA_BNazanin.lof)
 \tf@lof=\write6
 \openout6 = `Polar_SCL_Report_FA_BNazanin.lof'.
 
@@ -2175,8 +2175,8 @@ olden=2;script=arab;mapping=persian-tex-text;!
 ! Undefined control sequence.
 \@tabular ...eginR \fi \UseMathForPositioningText 
                                                   $\col@sep \tabcolsep \let ...
-l.1767 \end{tabularx}
-                     
+l.1767 د\end{tabularx}
+                      
 The control sequence at the end of the top line
 of your error message was never \def'ed. If you have
 misspelled it (e.g., `\hobx'), type `I' and the correct
@@ -2186,8 +2186,8 @@ and I'll forget about whatever was undefined.
 ! Undefined control sequence.
 \@tabular ...eginR \fi \UseMathForPositioningText 
                                                   $\col@sep \tabcolsep \let ...
-l.1767 \end{tabularx}
-                     
+l.1767 د\end{tabularx}
+                      
 The control sequence at the end of the top line
 of your error message was never \def'ed. If you have
 misspelled it (e.g., `\hobx'), type `I' and the correct
@@ -2197,8 +2197,8 @@ and I'll forget about whatever was undefined.
 ! Undefined control sequence.
 \@tabular ...eginR \fi \UseMathForPositioningText 
                                                   $\col@sep \tabcolsep \let ...
-l.1767 \end{tabularx}
-                     
+l.1767 د\end{tabularx}
+                      
 The control sequence at the end of the top line
 of your error message was never \def'ed. If you have
 misspelled it (e.g., `\hobx'), type `I' and the correct
@@ -2414,23 +2414,14 @@ L3 programming layer <2026-12-08>
 
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
-
-Package rerunfilecheck Warning: File `Polar_SCL_Report_FA_BNazanin.out' has cha
-nged.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `Polar_SCL_Report_FA_BNazanin.out':
-(rerunfilecheck)             Before: 6629614C744B15DFD681D4DD430386BE;26786
-(rerunfilecheck)             After:  A1F57A8DEFD610E2E248A0276A0BA23D;26365.
+Package rerunfilecheck Info: File `Polar_SCL_Report_FA_BNazanin.out' has not ch
+anged.
+(rerunfilecheck)             Checksum: A1F57A8DEFD610E2E248A0276A0BA23D;26365.
  ) 
 Here is how much of TeX's memory you used:
  34612 strings out of 402331
  703021 string characters out of 5430745
- 1272146 words of memory out of 5000000
+ 1271715 words of memory out of 5000000
  63315 multiletter control sequences out of 15000+600000
  638801 words of font info for 191 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
