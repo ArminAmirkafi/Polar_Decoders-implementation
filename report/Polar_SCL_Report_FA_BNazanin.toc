@@ -1,0 +1,106 @@
+\contentsline {chapter}{چکیده}{1}{chapter*.1}%
+\contentsline {chapter}{\numberline {1}مقدمه و مسئلۀ پژوهش}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}زمینۀ نظری}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}ایدۀ اصلی رمزگشایی متوالی}{1}{section.1.2}%
+\contentsline {section}{\numberline {1.3}ایدۀ اصلی رمزگشایی فهرستی}{2}{section.1.3}%
+\contentsline {section}{\numberline {1.4}دستاوردهای اصلی}{2}{section.1.4}%
+\contentsline {chapter}{\numberline {2}مبانی کدهای قطبی و نمادگذاری}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}تبدیل قطبی و ماتریس مولد}{3}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}ضرب کرونکر و خواص جبری هستۀ قطبی}{3}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}فضای پیام، نگاشت کرونکر و ساختار کد خطی}{4}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {2.1.3}فاصلۀ همینگ و کران پایین فاصلۀ کد}{5}{subsection.2.1.3}%
+\contentsline {section}{\numberline {2.2}قطبش کانال}{5}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}کانال پاک‌شدگی دودویی و ظرفیت آن}{5}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}قطبش دو نسخه از یک کانال}{6}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}تعمیم قطبش به چهار و $N$ کانال}{7}{subsection.2.2.3}%
+\contentsline {subsection}{\numberline {2.2.4}قضیۀ قطبش کانال}{7}{subsection.2.2.4}%
+\contentsline {section}{\numberline {2.3}مجموعۀ اطلاعاتی و مجموعۀ منجمد}{7}{section.2.3}%
+\contentsline {section}{\numberline {2.4}مدل کانال و نمادگذاری}{7}{section.2.4}%
+\contentsline {chapter}{\numberline {3}مبانی کدبرداری نرم و استخراج روابط \lr {LLR}}{9}{chapter.3}%
+\contentsline {section}{\numberline {3.1}کدبرداری سخت و نرم}{9}{section.3.1}%
+\contentsline {section}{\numberline {3.2}تعریف نسبت درست‌نمایی لگاریتمی}{9}{section.3.2}%
+\contentsline {section}{\numberline {3.3}محاسبۀ \lr {LLR} در کانال \lr {AWGN} با مدولاسیون \lr {BPSK}}{10}{section.3.3}%
+\contentsline {section}{\numberline {3.4}استخراج رابطۀ جمع \lr {LLR} در کد تکراری}{10}{section.3.4}%
+\contentsline {section}{\numberline {3.5}استخراج قانون تانژانت هایپربولیک برای کد \lr {SPC}}{10}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}تقریب \lr {Min-Sum}}{11}{subsection.3.5.1}%
+\contentsline {section}{\numberline {3.6}استخراج توابع $f$ و $g$ برای هستۀ قطبی طول دو}{11}{section.3.6}%
+\contentsline {subsection}{\numberline {3.6.1} ساختار کدبردار \lr {SC} برای کد قطبی در حوزه \lr {LLR} با طول $N=2$}{12}{subsection.3.6.1}%
+\contentsline {section}{\numberline {3.7}تعمیم روابط بازگشتی به طول چهار}{13}{section.3.7}%
+\contentsline {section}{\numberline {3.8}کانال‌های بیت}{14}{section.3.8}%
+\contentsline {section}{\numberline {3.9}روابط بازگشتی کانال‌های بیت}{14}{section.3.9}%
+\contentsline {subsection}{\numberline {3.9.1}تعبیر دو رابطۀ بازگشتی}{15}{subsection.3.9.1}%
+\contentsline {section}{\numberline {3.10}الگوریتم سطح بالای \lr {SC}}{15}{section.3.10}%
+\contentsline {section}{\numberline {3.11}شماره‌گذاری شاخه‌ها و آرایه‌های داده}{16}{section.3.11}%
+\contentsline {subsection}{\numberline {3.11.1}آرایۀ احتمال‌ها}{16}{subsection.3.11.1}%
+\contentsline {subsection}{\numberline {3.11.2}(\lr {partial sums})آرایۀ بیت‌های جزئی}{16}{subsection.3.11.2}%
+\contentsline {section}{\numberline {3.12}پیاده‌سازی اولیه: الگوریتم‌های ۲ تا ۴}{17}{section.3.12}%
+\contentsline {subsection}{\numberline {3.12.1}تابع محاسبۀ احتمال‌ها؛ الگوریتم ۳}{17}{subsection.3.12.1}%
+\contentsline {subsubsection}{\numberline {3.12.1.1}اثبات تعداد فراخوانی‌های تابع \lr {recursivelyCalcP}}{18}{subsubsection.3.12.1.1}%
+\contentsline {subsection}{\numberline {3.12.2}پیچیدگی زمانی:}{19}{subsection.3.12.2}%
+\contentsline {subsection}{\numberline {3.12.3}به‌روزرسانی بیت‌های جزئی؛ الگوریتم ۴}{19}{subsection.3.12.3}%
+\contentsline {subsection}{\numberline {3.12.4}پیچیدگی فضایی دیکودر حذف متوالی \lr (SC)}{20}{subsection.3.12.4}%
+\contentsline {paragraph}{۱. پیچیدگی فضایی آرایه \lr {P}}{21}{section*.23}%
+\contentsline {paragraph}{۲. پیچیدگی فضایی آرایه \lr {B}}{21}{section*.24}%
+\contentsline {paragraph}{۳. پیچیدگی فضایی کل دیکودر}{21}{section*.25}%
+\contentsline {chapter}{\numberline {4}کاهش پیچیدگی حافظه در کدبرداری \lr {SC}}{23}{chapter.4}%
+\contentsline {section}{\numberline {4.1}مشاهدۀ کلیدی}{23}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}فشرده‌سازی آرایه بیت‌های جزئی (\lr {Partial-Sum Array Compression})}{23}{subsection.4.1.1}%
+\contentsline {subsubsection}{\numberline {4.1.1.1}ارتباط ساختار تبدیل قطبی با زوج و فرد بودن فاز}{23}{subsubsection.4.1.1.1}%
+\contentsline {subsubsection}{\numberline {4.1.1.2}علت استفاده از دو خانه حافظه}{24}{subsubsection.4.1.1.2}%
+\contentsline {subsubsection}{\numberline {4.1.1.3}رابطه فشرده‌سازی آرایه بیت‌های جزئی}{25}{subsubsection.4.1.1.3}%
+\contentsline {subsubsection}{\numberline {4.1.1.4}انتقال بیت‌های جزئی به لایه پایین‌تر}{26}{subsubsection.4.1.1.4}%
+\contentsline {subsubsection}{\numberline {4.1.1.5}مثال عددی برای کد قطبی با طول هشت}{26}{subsubsection.4.1.1.5}%
+\contentsline {subsubsection}{\numberline {4.1.1.6}تحلیل پیچیدگی حافظه}{28}{subsubsection.4.1.1.6}%
+\contentsline {section}{\numberline {4.2}الگوریتم‌های کم‌حافظه}{29}{section.4.2}%
+\contentsline {section}{\numberline {4.3}تحلیل پیچیدگی}{30}{section.4.3}%
+\contentsline {chapter}{\numberline {5}کدبرداری حذف متوالی فهرستی (\lr {SCL})}{32}{chapter.5}%
+\contentsline {section}{\numberline {5.1}شاخه‌زنی مسیرها و هرس فهرست}{32}{section.5.1}%
+\contentsline {section}{\numberline {5.2}چرا پیاده‌سازی ساده ناکارآمد است؟}{32}{section.5.2}%
+\contentsline {section}{\numberline {5.3}ایدۀ کپی تنبل}{33}{section.5.3}%
+\contentsline {section}{\numberline {5.4}ساختارهای دادۀ سطح پایین؛ الگوریتم‌های ۸ تا ۱۳}{33}{section.5.4}%
+\contentsline {subsection}{\numberline {5.4.1}مقداردهی اولیه؛ الگوریتم ۸}{33}{subsection.5.4.1}%
+\contentsline {subsection}{\numberline {5.4.2}فعال‌سازی مسیر اولیه؛ الگوریتم ۹}{34}{subsection.5.4.2}%
+\contentsline {subsection}{\numberline {5.4.3}تکثیر مسیر؛ الگوریتم ۱۰}{34}{subsection.5.4.3}%
+\contentsline {subsection}{\numberline {5.4.4}حذف مسیر؛ الگوریتم ۱۱}{34}{subsection.5.4.4}%
+\contentsline {subsection}{\numberline {5.4.5}دریافت اشاره‌گر و جداسازی هنگام نوشتن؛ الگوریتم ۱۲}{34}{subsection.5.4.5}%
+\contentsline {subsection}{\numberline {5.4.6}بررسی وضعیت مسیر؛ الگوریتم ۱۳}{34}{subsection.5.4.6}%
+\contentsline {section}{\numberline {5.5}اعتبار توالی فراخوانی‌ها و استقلال مسیرها}{34}{section.5.5}%
+\contentsline {section}{\numberline {5.6}توابع سطح میانی: الگوریتم‌های ۱۴ و ۱۵}{35}{section.5.6}%
+\contentsline {subsection}{\numberline {5.6.1}مسئلۀ کم‌ریزی عددی}{35}{subsection.5.6.1}%
+\contentsline {section}{\numberline {5.7}توابع سطح بالا و حلقۀ اصلی \lr {SCL}}{37}{section.5.7}%
+\contentsline {subsection}{\numberline {5.7.1}ادامۀ مسیرها برای بیت منجمد؛ الگوریتم ۱۷}{37}{subsection.5.7.1}%
+\contentsline {subsection}{\numberline {5.7.2}ادامۀ مسیرها برای بیت اطلاعاتی؛ الگوریتم ۱۸}{37}{subsection.5.7.2}%
+\contentsline {subsection}{\numberline {5.7.3}انتخاب محتمل‌ترین مسیر؛ الگوریتم ۱۹}{39}{subsection.5.7.3}%
+\contentsline {section}{\numberline {5.8}مرور کامل ۱۹ الگوریتم}{39}{section.5.8}%
+\contentsline {section}{\numberline {5.9}تحلیل پیچیدگی زمانی و حافظه‌ای}{40}{section.5.9}%
+\contentsline {chapter}{\numberline {6}پیاده‌سازی عملی کدگذار و رمزگشاها در حوزۀ \lr {LLR}}{42}{chapter.6}%
+\contentsline {section}{\numberline {6.1}پارامترهای مشترک و دنبالۀ قابلیت اطمینان}{42}{section.6.1}%
+\contentsline {section}{\numberline {6.2}کدگذار قطبی}{42}{section.6.2}%
+\contentsline {section}{\numberline {6.3}پیاده‌سازی درختی رمزگشای \lr {SC} در حوزۀ \lr {LLR}}{43}{section.6.3}%
+\contentsline {subsection}{\numberline {6.3.1}ساختار حافظه و متغیرهای اصلی}{43}{subsection.6.3.1}%
+\contentsline {subsection}{\numberline {6.3.2}تصمیم‌گیری در برگ‌ها}{44}{subsection.6.3.2}%
+\contentsline {subsection}{\numberline {6.3.3}حرکت به فرزند چپ، راست و بازگشت به والد}{44}{subsection.6.3.3}%
+\contentsline {section}{\numberline {6.4}پیاده‌سازی رمزگشای \lr {SCL} در حوزۀ \lr {LLR}}{46}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}تفاوت ساختار \lr {SCL} با \lr {SC}}{46}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}معیار مسیر در حوزۀ \lr {LLR}}{46}{subsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.4.3}شاخه‌زنی و هرس فهرست در بیت اطلاعاتی}{46}{subsection.6.4.3}%
+\contentsline {subsection}{\numberline {6.4.4}تفسیر آرایه‌ها و مراحل کد \lr {MATLAB}}{49}{subsection.6.4.4}%
+\contentsline {section}{\numberline {6.5}مقایسۀ دو پیاده‌سازی \lr {LLR}}{49}{section.6.5}%
+\contentsline {section}{\numberline {6.6}ملاحظات پیاده‌سازی و کنترل صحت}{50}{section.6.6}%
+\contentsline {chapter}{\numberline {7}کدهای قطبی اصلاح‌شده با \lr {CRC}}{51}{chapter.7}%
+\contentsline {section}{\numberline {7.1}مسئلۀ انتخاب مسیر نهایی}{51}{section.7.1}%
+\contentsline {section}{\numberline {7.2}الحاق \lr {CRC} به بیت‌های آزاد}{51}{section.7.2}%
+\contentsline {section}{\numberline {7.3}قاعدۀ انتخاب مسیر با \lr {CRC}}{51}{section.7.3}%
+\contentsline {section}{\numberline {7.4}کدگذاری سیستماتیک}{52}{section.7.4}%
+\contentsline {chapter}{\numberline {8}نتایج شبیه‌سازی و تحلیل نمودارها}{53}{chapter.8}%
+\contentsline {section}{\numberline {8.1}نرخ خطای کلمه برای طول ۲۰۴۸}{53}{section.8.1}%
+\contentsline {section}{\numberline {8.2}مقایسۀ نرخ خطای بیت با \lr {LDPC}}{53}{section.8.2}%
+\contentsline {section}{\numberline {8.3}مقایسۀ نرخ نرمال‌شدۀ خانواده‌های کد}{54}{section.8.3}%
+\contentsline {section}{\numberline {8.4}اثر اندازۀ فهرست برای طول‌های ۲۰۴۸ و ۸۱۹۲}{54}{section.8.4}%
+\contentsline {section}{\numberline {8.5}تفسیر کران \lr {ML}}{55}{section.8.5}%
+\contentsline {chapter}{\numberline {9}تحلیل انتقادی و جمع‌بندی}{56}{chapter.9}%
+\contentsline {section}{\numberline {9.1}مقایسۀ \lr {SC} و \lr {SCL}}{56}{section.9.1}%
+\contentsline {section}{\numberline {9.2}نقاط قوت روش}{56}{section.9.2}%
+\contentsline {section}{\numberline {9.3}محدودیت‌ها و ملاحظات}{57}{section.9.3}%
+\contentsline {section}{\numberline {9.4}برداشت مهندسی از الگوریتم}{57}{section.9.4}%
+\contentsline {section}{\numberline {9.5}جمع‌بندی نهایی}{57}{section.9.5}%

@@ -1,0 +1,17 @@
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {3.1}{\ignorespaces ساختار کدبردار \lr {SC} در \lr {N=2}}}{12}{figure.caption.8}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces ساختار کدبردار \lr {SC} برای $N=4$}}{13}{figure.caption.12}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {5.1}{\ignorespaces درخت مسیرهای رمزگشایی برای اندازۀ فهرست $L=4$. مسیرهای خاکستری حذف شده‌اند و در هر سطح حداکثر چهار مسیر ادامه می‌یابد. نمایش درخت مسیرهای فعال و مسیرهای حذف‌شده.}}{32}{figure.caption.26}%
+\contentsline {figure}{\numberline {5.2}{\ignorespaces نمای مفهومی روش کپی تنبل: اشتراک آرایه تا زمان نخستین نوشتن حفظ می‌شود و سپس مسیر نویسنده نسخۀ مستقل می‌گیرد.}}{33}{figure.caption.27}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {8.1}{\ignorespaces نرخ خطای کلمه برای کد قطبی با طول $n=2048$ و نرخ $1/2$ در اندازه‌های فهرست مختلف. نقاط مشخص‌شده به کران‌های مربوط به رسیدن به نرخ خطای کلمۀ $10^{-5}$ اشاره دارند. }}{53}{figure.caption.33}%
+\contentsline {figure}{\numberline {8.2}{\ignorespaces مقایسۀ نرخ خطای بیت در رمزگشایی \lr {SC}، \lr {SCL}، نسخۀ \lr {CRC}دار و کد \lr {LDPC} استاندارد \lr {WiMax}. }}{54}{figure.caption.34}%
+\contentsline {figure}{\numberline {8.3}{\ignorespaces مقایسۀ نرخ نرمال‌شدۀ خانواده‌های مختلف کد روی کانال \lr {BIAWGN}برای احتمال خطای هدف $10^{-4}$. }}{54}{figure.caption.35}%
+\contentsline {figure}{\numberline {8.4}{\ignorespaces نرخ خطای کلمه برای کدهای قطبی با طول $n=2048$ (بالا) و $n=8192$ (پایین)، نرخ $1/2$ و اندازه‌های مختلف فهرست. }}{55}{figure.caption.36}%
+\addvspace {10\p@ }

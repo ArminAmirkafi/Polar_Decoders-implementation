@@ -1,0 +1,16 @@
+\contentsline {algorithm}{\numberline {\lr {1}}{\ignorespaces شرح سطح بالای کدبرداری حذف متوالی؛ الگوریتم ۱}}{16}{algorithm.1}%
+\contentsline {algorithm}{\numberline {\lr {2}}{\ignorespaces پیاده‌سازی اولیۀ کدبردار \lr {SC}؛ الگوریتم ۲}}{17}{algorithm.2}%
+\contentsline {algorithm}{\numberline {\lr {3}}{\ignorespaces محاسبۀ بازگشتی احتمال‌ها؛ الگوریتم ۳}}{18}{algorithm.3}%
+\contentsline {algorithm}{\numberline {\lr {4}}{\ignorespaces به‌روزرسانی بازگشتی بیت‌های جزئی؛ الگوریتم ۴}}{20}{algorithm.4}%
+\contentsline {algorithm}{\numberline {\lr {5}}{\ignorespaces حلقۀ اصلی رمزگشای \lr {SC} با حافظۀ کارآمد؛ الگوریتم ۵}}{29}{algorithm.5}%
+\contentsline {algorithm}{\numberline {\lr {6}}{\ignorespaces تابع محاسبۀ احتمال در نسخۀ کم‌حافظه؛ الگوریتم ۶}}{30}{algorithm.6}%
+\contentsline {algorithm}{\numberline {\lr {7}}{\ignorespaces به‌روزرسانی بیت‌های جزئی در نسخۀ کم‌حافظه؛ الگوریتم ۷}}{30}{algorithm.7}%
+\contentsline {algorithm}{\numberline {\lr {8}}{\ignorespaces محاسبۀ احتمال‌ها برای همۀ مسیرهای فعال و نرمال‌سازی؛ الگوریتم ۱۴}}{36}{algorithm.8}%
+\contentsline {algorithm}{\numberline {\lr {9}}{\ignorespaces به‌روزرسانی بیت‌های جزئی برای همۀ مسیرهای فعال؛ الگوریتم ۱۵}}{36}{algorithm.9}%
+\contentsline {algorithm}{\numberline {\lr {10}}{\ignorespaces حلقۀ اصلی رمزگشای \lr {SCL}؛ الگوریتم ۱۶}}{37}{algorithm.10}%
+\contentsline {algorithm}{\numberline {\lr {11}}{\ignorespaces ادامۀ مسیرها برای بیت منجمد؛ الگوریتم ۱۷}}{37}{algorithm.11}%
+\contentsline {algorithm}{\numberline {\lr {12}}{\ignorespaces انتخاب و هرس شاخه‌های بیت اطلاعاتی؛ الگوریتم ۱۸}}{38}{algorithm.12}%
+\contentsline {algorithm}{\numberline {\lr {13}}{\ignorespaces یافتن محتمل‌ترین مسیر نهایی؛ الگوریتم ۱۹}}{39}{algorithm.13}%
+\contentsline {algorithm}{\numberline {\lr {14}}{\ignorespaces شبه‌کد کدگذار قطبی}}{43}{algorithm.14}%
+\contentsline {algorithm}{\numberline {\lr {15}}{\ignorespaces شبه‌کد رمزگشای \lr {SC} در حوزۀ \lr {LLR} با پیمایش درختی}}{45}{algorithm.15}%
+\contentsline {algorithm}{\numberline {\lr {16}}{\ignorespaces شبه‌کد رمزگشای \lr {SCL} در حوزۀ \lr {LLR}}}{48}{algorithm.16}%
